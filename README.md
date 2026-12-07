@@ -26,6 +26,7 @@ Haha!🤣
   ![React](https://img.shields.io/badge/-React-333?style=flat&logo=react)
   ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-333?style=flat&logo=Tailwind-CSS)
   ![NextJS](https://img.shields.io/badge/-NextJS-333?logo=Next.js)
+  ![SFDC]([https://img.shields.io/badge/-Visual%20Studio%20Code-333?style=flat&logo=visual-studio-code&logoColor=007ACC](https://img.shields.io/badge/-Salesforce-333?style=flat&logo=salesforce&logoColor=00A1E0))
 - ⚙️ &nbsp;
   ![GitHub](https://img.shields.io/badge/-GitHub-333?style=flat&logo=github)
   ![Markdown](https://img.shields.io/badge/-Markdown-333?style=flat&logo=markdown)
